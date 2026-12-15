@@ -1,0 +1,19 @@
+{
+  "name": "implement",
+  "displayName": "Implement (Git Flow Post-Plan Executor)",
+  "description": "Post-/plan Git Flow implementation skill: branches off development into feature/*, fix/*, or docs/*, implements changes unstaged and uncommitted, runs compiler and CI checks, auto-fixes regressions, and reports changes or fix recommendations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Prince Amorsolo C. Remo",
+    "url": "https://github.com/Oeubx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Oeubx/implement.git"
+  },
+  "suggestedPrompts": [
+    "/implement",
+    "implement config",
+    "reset implement config"
+  ]
+}
