@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local per-project implement runtime config override (never commit!)
+.agents/implement.config.json
+
+# Dependencies & temporary logs/artifacts
+node_modules/
+*.log
+*.tsbuildinfo
+tmp/
+.tmp/
